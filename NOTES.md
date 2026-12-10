@@ -1,0 +1,8 @@
+- Broke: city aliases were case-sensitive; experience ranges used the last number instead of the lowest.
+- Broke: dedupe treated case and city-alias variants as different posts.
+- Also found: deduping before filtering could drop a fresher post behind a non-fresher copy.
+- Changed: fixed the above, matched "intern" as a whole word, added search() and GET /jobs (Flask).
+- Dedupe ignores URL (so tracking params don't matter) and the feed keeps the newest copy.
+- Threw away: database, pagination, frontend track.
+- Limit: "Senior" titles tagged Fresher still appear, because the rule uses only the experience field.
+- Limit: experience given in months is not handled; the API has no auth or rate limit.
