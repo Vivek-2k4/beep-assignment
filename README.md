@@ -59,3 +59,15 @@ python -m pytest -q
 ```
 
 **Current test status:** All 3 provided tests pass.
+
+## Deployment
+
+The backend is deployed on Render and publicly accessible.
+
+**Live API:** https://beep-assignment-z7at.onrender.com/jobs
+
+Example endpoints:
+- `/jobs`
+- `/jobs?city=Pune`
+- `/jobs?q=analyst`
+- `/jobs?city=Pune&q=analyst`
